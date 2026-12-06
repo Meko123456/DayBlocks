@@ -90,7 +90,7 @@ Two rules the build enforces rather than documents:
 | `dayblocks.kmp.feature` | All three, plus domain, design system, lifecycle ViewModel, coroutines-test and Turbine |
 
 Versions live in `gradle/libs.versions.toml` and match the rest of the fleet: AGP 9.5.2,
-Kotlin 2.4.21, Gradle 9.9.2, compileSdk 37. Compose Multiplatform is 1.12.2.
+Kotlin 2.4.21, Gradle 9.9.3, compileSdk 37. Compose Multiplatform is 1.12.2.
 
 ## Reminders
 
